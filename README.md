@@ -1,6 +1,6 @@
 # Getting Started with Create React App
 
-This project realate to react CRUD
+This project relate to react CRUD
 
 ## How to start this project
  
