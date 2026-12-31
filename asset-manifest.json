@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/crud-react-app/static/css/main.b1d42b08.css",
+    "main.js": "/crud-react-app/static/js/main.e59d107c.js",
+    "static/js/787.a8b1c1c3.chunk.js": "/crud-react-app/static/js/787.a8b1c1c3.chunk.js",
+    "index.html": "/crud-react-app/index.html",
+    "main.b1d42b08.css.map": "/crud-react-app/static/css/main.b1d42b08.css.map",
+    "main.e59d107c.js.map": "/crud-react-app/static/js/main.e59d107c.js.map",
+    "787.a8b1c1c3.chunk.js.map": "/crud-react-app/static/js/787.a8b1c1c3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b1d42b08.css",
+    "static/js/main.e59d107c.js"
+  ]
+}
