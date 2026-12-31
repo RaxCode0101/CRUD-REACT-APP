@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/CRUD-REACT-APP/static/css/main.e1834b82.css",
-    "main.js": "/CRUD-REACT-APP/static/js/main.e0f2e159.js",
+    "main.css": "/CRUD-REACT-APP/static/css/main.e1950445.css",
+    "main.js": "/CRUD-REACT-APP/static/js/main.297481a5.js",
     "static/js/787.a8b1c1c3.chunk.js": "/CRUD-REACT-APP/static/js/787.a8b1c1c3.chunk.js",
     "index.html": "/CRUD-REACT-APP/index.html",
-    "main.e1834b82.css.map": "/CRUD-REACT-APP/static/css/main.e1834b82.css.map",
-    "main.e0f2e159.js.map": "/CRUD-REACT-APP/static/js/main.e0f2e159.js.map",
+    "main.e1950445.css.map": "/CRUD-REACT-APP/static/css/main.e1950445.css.map",
+    "main.297481a5.js.map": "/CRUD-REACT-APP/static/js/main.297481a5.js.map",
     "787.a8b1c1c3.chunk.js.map": "/CRUD-REACT-APP/static/js/787.a8b1c1c3.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e1834b82.css",
-    "static/js/main.e0f2e159.js"
+    "static/css/main.e1950445.css",
+    "static/js/main.297481a5.js"
   ]
 }
