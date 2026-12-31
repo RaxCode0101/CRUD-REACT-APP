@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <radialGradient id="orbGrad" cx="30%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#050a18" />
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#orbGrad)" />
+  <path
+    d="M17 24C17 21.7909 18.7909 20 21 20H43C45.2091 20 47 21.7909 47 24V27.5C44.5147 27.5 42.5 29.5147 42.5 32C42.5 34.4853 44.5147 36.5 47 36.5V40C47 42.2091 45.2091 44 43 44H21C18.7909 44 17 42.2091 17 40V36.5C19.4853 36.5 21.5 34.4853 21.5 32C21.5 29.5147 19.4853 27.5 17 27.5V24Z"
+    stroke="#ffffff"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M27 25V28M27 31.5V32.5M27 36V39"
+    stroke="#e0f2fe"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+</svg>
